@@ -1,19 +1,19 @@
 username: wuyilin
-updatedAt: 2026-11-30T03:08:00.646Z
+updatedAt: 2026-11-30T09:44:09.105Z
 skills:
   teamai:
     count: 22
     lastUsed: 2026-11-26T11:49:20.145Z
 interventions:
-  sessions: 2223
+  sessions: 2224
   interrupt: 0
   toolReject: 0
   correction: 153
-prompts: 10743
+prompts: 10744
 tokens:
-  input: 2120097366
-  output: 161931181
-  cacheRead: 39718204672
+  input: 2120180051
+  output: 161936045
+  cacheRead: 39719468160
   cacheCreation: 0
 daily:
   2026-10-16:
@@ -406,17 +406,28 @@ daily:
     costMicros: 0
     cacheReadTokens: 28682368
     cacheEligibleInputTokens: 29389630
+  2026-11-30:
+    sessionsEnded: 1
+    sessionsSucceeded: 1
+    promptTurns: 1
+    durationMs: 251885
+    sessionsCorrected: 0
+    pricedRequests: 20
+    costMicros: 340359
+    cacheReadTokens: 1263488
+    cacheEligibleInputTokens: 1346173
+    priceVersion: litellm-2026-10-31-b264711
 attended:
   interventions:
-    sessions: 222
+    sessions: 223
     interrupt: 0
     toolReject: 0
     correction: 10
-  prompts: 976
+  prompts: 977
   tokens:
-    input: 139563896
-    output: 9448999
-    cacheRead: 3649138048
+    input: 139646581
+    output: 9453863
+    cacheRead: 3650401536
     cacheCreation: 0
   daily:
     2026-10-28:
@@ -709,13 +720,24 @@ attended:
       costMicros: 0
       cacheReadTokens: 28682368
       cacheEligibleInputTokens: 29389630
+    2026-11-30:
+      sessionsEnded: 1
+      sessionsSucceeded: 1
+      promptTurns: 1
+      durationMs: 251885
+      sessionsCorrected: 0
+      pricedRequests: 20
+      costMicros: 340359
+      cacheReadTokens: 1263488
+      cacheEligibleInputTokens: 1346173
+      priceVersion: litellm-2026-10-31-b264711
 outcomes:
   attended:
     none:
-      sessions: 182
+      sessions: 183
       tokens:
-        input: 40707210
-        output: 3563339
+        input: 40789895
+        output: 3568203
       interventions: 5
     commit:
       sessions: 1
