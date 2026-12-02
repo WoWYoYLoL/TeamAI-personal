@@ -1,15 +1,15 @@
 username: wuyilin
-updatedAt: 2026-12-02T08:29:56.016Z
+updatedAt: 2026-12-02T08:30:11.892Z
 skills:
   teamai:
     count: 22
     lastUsed: 2026-11-26T11:49:20.145Z
 interventions:
-  sessions: 2260
+  sessions: 2261
   interrupt: 0
   toolReject: 0
   correction: 153
-prompts: 10780
+prompts: 10781
 tokens:
   input: 2120180051
   output: 161936045
@@ -439,11 +439,11 @@ daily:
     cacheEligibleInputTokens: 0
 attended:
   interventions:
-    sessions: 259
+    sessions: 260
     interrupt: 0
     toolReject: 0
     correction: 10
-  prompts: 1013
+  prompts: 1014
   tokens:
     input: 139646581
     output: 9453863
