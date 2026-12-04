@@ -1,15 +1,15 @@
 username: wuyilin
-updatedAt: 2026-12-04T01:20:04.535Z
+updatedAt: 2026-12-04T07:18:47.109Z
 skills:
   teamai:
     count: 22
     lastUsed: 2026-11-26T11:49:20.145Z
 interventions:
-  sessions: 2318
+  sessions: 2319
   interrupt: 0
   toolReject: 0
   correction: 153
-prompts: 10843
+prompts: 10844
 tokens:
   input: 2120514620
   output: 161943238
@@ -450,11 +450,11 @@ daily:
     priceVersion: litellm-2026-10-31-b264711
 attended:
   interventions:
-    sessions: 317
+    sessions: 318
     interrupt: 0
     toolReject: 0
     correction: 10
-  prompts: 1076
+  prompts: 1077
   tokens:
     input: 139981150
     output: 9461056
@@ -796,10 +796,10 @@ attended:
 outcomes:
   attended:
     none:
-      sessions: 276
+      sessions: 277
       tokens:
-        input: 40898828
-        output: 3570668
+        input: 41124464
+        output: 3575396
       interventions: 5
     commit:
       sessions: 1
